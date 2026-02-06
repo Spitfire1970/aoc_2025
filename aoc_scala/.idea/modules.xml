@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/aoc/aoc.iml" filepath="$PROJECT_DIR$/.idea/modules/aoc/aoc.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/aoc/aoc.aoc-build.iml" filepath="$PROJECT_DIR$/.idea/modules/aoc/aoc.aoc-build.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/aoc/aoc.main.iml" filepath="$PROJECT_DIR$/.idea/modules/aoc/aoc.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/aoc/aoc.test.iml" filepath="$PROJECT_DIR$/.idea/modules/aoc/aoc.test.iml" />
+    </modules>
+  </component>
+</project>
